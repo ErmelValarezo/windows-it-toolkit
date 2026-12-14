@@ -1,0 +1,9 @@
+# Reportes y logs generados (evita exponer hostnames, IPs, series o MACs reales)
+*.csv
+*.log
+output/
+
+# Archivos del sistema y editor
+Thumbs.db
+.DS_Store
+.vscode/
